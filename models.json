@@ -44,6 +44,19 @@
       "bestFor": "High-volume routing, classification, and low-latency chat"
     },
     {
+      "id": "openai-gpt-6-1-terra",
+      "name": "GPT-6.1 Terra",
+      "provider": "OpenAI",
+      "tier": "Mid-Tier",
+      "inputPer1M": 1.0,
+      "outputPer1M": 5.0,
+      "cachedInputPer1M": 0.05,
+      "supportsBatch": true,
+      "batchDiscount": 0.5,
+      "contextWindow": "400K",
+      "bestFor": "Cost-balanced coding, structured extraction, and mid-tier agent loops"
+    },
+    {
       "id": "openai-gpt-6-2-sol",
       "name": "GPT-6.2 Sol",
       "provider": "OpenAI",
@@ -68,6 +81,19 @@
       "batchDiscount": 0.5,
       "contextWindow": "400K",
       "bestFor": "Deep research synthesis, formal verification, and hard reasoning"
+    },
+    {
+      "id": "openai-gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "tier": "Frontier Pro",
+      "inputPer1M": 8.0,
+      "outputPer1M": 40.0,
+      "cachedInputPer1M": 0.4,
+      "supportsBatch": true,
+      "batchDiscount": 0.5,
+      "contextWindow": "400K",
+      "bestFor": "Latest flagship OpenAI reasoning for autonomous R&D and verification"
     },
     {
       "id": "anthropic-claude-haiku-5-5",
@@ -96,6 +122,19 @@
       "bestFor": "Software engineering, structured analysis, and tool-use agents"
     },
     {
+      "id": "anthropic-claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "tier": "Flagship",
+      "inputPer1M": 2.0,
+      "outputPer1M": 10.0,
+      "cachedInputPer1M": 0.1,
+      "supportsBatch": true,
+      "batchDiscount": 0.5,
+      "contextWindow": "1M",
+      "bestFor": "Latest Claude flagship for full-stack coding and agent orchestration"
+    },
+    {
       "id": "anthropic-claude-opus-5-5",
       "name": "Claude Opus 5.5",
       "provider": "Anthropic",
@@ -107,6 +146,32 @@
       "batchDiscount": 0.5,
       "contextWindow": "1M",
       "bestFor": "Complex architecture design, auditing, and autonomous coding"
+    },
+    {
+      "id": "anthropic-claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "tier": "Frontier",
+      "inputPer1M": 4.0,
+      "outputPer1M": 20.0,
+      "cachedInputPer1M": 0.2,
+      "supportsBatch": true,
+      "batchDiscount": 0.5,
+      "contextWindow": "1M",
+      "bestFor": "Latest Claude frontier reasoning, security auditing, and architecture"
+    },
+    {
+      "id": "anthropic-claude-fable-5-2",
+      "name": "Claude Fable 5.2",
+      "provider": "Anthropic",
+      "tier": "Frontier Pro",
+      "inputPer1M": 8.0,
+      "outputPer1M": 40.0,
+      "cachedInputPer1M": 0.4,
+      "supportsBatch": true,
+      "batchDiscount": 0.5,
+      "contextWindow": "1M",
+      "bestFor": "Ultra-long synthesis, high-stakes research, and peak creative writing"
     },
     {
       "id": "google-gemini-2-5-flash-lite",
@@ -133,6 +198,19 @@
       "batchDiscount": 0.5,
       "contextWindow": "1M",
       "bestFor": "Cost-efficient multimodal RAG and high-speed agent loops"
+    },
+    {
+      "id": "google-gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "provider": "Google",
+      "tier": "Mid-Flagship",
+      "inputPer1M": 1.5,
+      "outputPer1M": 7.5,
+      "cachedInputPer1M": 0.075,
+      "supportsBatch": true,
+      "batchDiscount": 0.5,
+      "contextWindow": "2M",
+      "bestFor": "High-value 2M-context reasoning, repo analysis, and production agents"
     },
     {
       "id": "google-gemini-4-neon",

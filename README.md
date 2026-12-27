@@ -4,11 +4,11 @@
 [![Open JSON API](https://img.shields.io/badge/JSON_API-CC0--1.0-10b981?style=flat-square)](https://apiburnrate.com/api/models.json)
 [![Last Verified](https://img.shields.io/badge/Rates_Verified-2026--12--27-2563eb?style=flat-square)](https://apiburnrate.com/compare/openai-vs-anthropic-vs-gemini-pricing/)
 
-A clean, audited late-2026 **LLM API token pricing dataset** (`models.json`) and zero-dependency Node.js CLI calculator covering **OpenAI**, **Anthropic**, and **Google Gemini** — maintained by **[ApiBurnRate.com](https://apiburnrate.com/)**.
+A clean, audited late-2026 **LLM API token pricing dataset** (`models.json` — **16 verified models**) and zero-dependency Node.js CLI calculator covering **OpenAI**, **Anthropic**, and **Google Gemini** — maintained by **[ApiBurnRate.com](https://apiburnrate.com/)**.
 
 ---
 
-## Verified Late-2026 LLM API Rates (USD / 1M Tokens)
+## Verified Late-2026 LLM API Rates (USD / 1M Tokens — 16 Models)
 
 | Model | Provider | Tier | Context | Input / 1M | Output / 1M | Cached In / 1M | Cache Off | Batch API |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
@@ -16,12 +16,18 @@ A clean, audited late-2026 **LLM API token pricing dataset** (`models.json`) and
 | **GPT-6 Luna** | OpenAI | Economy | 256K | $0.10 | $0.50 | $0.01 | 90% | 50% off |
 | **Claude Haiku 5.5** | Anthropic | Economy | 200K | $0.10 | $0.50 | $0.01 | 90% | 50% off |
 | **Gemini 3.8 Flash** | Google | Mid-Tier | 1M | $0.75 | $3.75 | $0.075 | 90% | 50% off |
+| **GPT-6.1 Terra** | OpenAI | Mid-Tier | 400K | $1.00 | $5.00 | $0.05 | 95% | 50% off |
+| **Gemini 4 Hydrogen** | Google | Mid-Flagship | 2M | $1.50 | $7.50 | $0.075 | 95% | 50% off |
 | **GPT-6.2 Sol** | OpenAI | Flagship | 400K | $2.00 | $10.00 | $0.10 | 95% | 50% off |
 | **Claude Sonnet 5.5** | Anthropic | Flagship | 1M | $2.00 | $10.00 | $0.10 | 95% | 50% off |
+| **Claude Sonnet 5.6** | Anthropic | Flagship | 1M | $2.00 | $10.00 | $0.10 | 95% | 50% off |
 | **Gemini 4 Neon** | Google | Flagship | 2M | $3.00 | $15.00 | $0.15 | 95% | 50% off |
 | **Claude Opus 5.5** | Anthropic | Frontier | 1M | $4.00 | $20.00 | $0.20 | 95% | 50% off |
+| **Claude Opus 5.6** | Anthropic | Frontier | 1M | $4.00 | $20.00 | $0.20 | 95% | 50% off |
 | **Gemini 4 Carbon** | Google | Frontier | 2M | $4.00 | $20.00 | $0.20 | 95% | 50% off |
 | **GPT-6.2 Astra** | OpenAI | Frontier Pro | 400K | $8.00 | $40.00 | $0.40 | 95% | 50% off |
+| **GPT-6.3 Astra** | OpenAI | Frontier Pro | 400K | $8.00 | $40.00 | $0.40 | 95% | 50% off |
+| **Claude Fable 5.2** | Anthropic | Frontier Pro | 1M | $8.00 | $40.00 | $0.40 | 95% | 50% off |
 
 ---
 
