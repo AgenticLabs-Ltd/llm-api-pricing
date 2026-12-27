@@ -1,0 +1,164 @@
+{
+  "lastUpdated": "2026-12-27",
+  "currency": "USD",
+  "unit": "per_1m_tokens",
+  "notes": "Published list prices in USD per 1,000,000 tokens (standard context tier). Update rates here and rebuild to refresh all calculators, comparison tables, and worked examples automatically.",
+  "providers": {
+    "OpenAI": {
+      "name": "OpenAI",
+      "color": "#0F172A",
+      "badgeBg": "#F1F5F9",
+      "badgeText": "#0F172A",
+      "cacheMode": "Automatic prefix caching (no write surcharge)",
+      "batchDocs": "50% discount on 24-hour async Batch API"
+    },
+    "Anthropic": {
+      "name": "Anthropic",
+      "color": "#C2410C",
+      "badgeBg": "#FFF7ED",
+      "badgeText": "#9A3412",
+      "cacheMode": "Explicit/auto cache breakpoints (1.25x 5-min write, 2x 1-hr write)",
+      "batchDocs": "50% discount on Message Batches API"
+    },
+    "Google": {
+      "name": "Google",
+      "color": "#1D4ED8",
+      "badgeBg": "#EFF6FF",
+      "badgeText": "#1E40AF",
+      "cacheMode": "Implicit prefix caching (free) & explicit context caching (storage/hr)",
+      "batchDocs": "50% discount on Gemini Batch API"
+    }
+  },
+  "models": [
+    {
+      "id": "openai-gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "provider": "OpenAI",
+      "tier": "Economy",
+      "inputPer1M": 0.1,
+      "outputPer1M": 0.5,
+      "cachedInputPer1M": 0.01,
+      "supportsBatch": true,
+      "batchDiscount": 0.5,
+      "contextWindow": "256K",
+      "bestFor": "High-volume routing, classification, and low-latency chat"
+    },
+    {
+      "id": "openai-gpt-6-2-sol",
+      "name": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "tier": "Flagship",
+      "inputPer1M": 2.0,
+      "outputPer1M": 10.0,
+      "cachedInputPer1M": 0.1,
+      "supportsBatch": true,
+      "batchDiscount": 0.5,
+      "contextWindow": "400K",
+      "bestFor": "Production agents, multi-step RAG, and enterprise codegen"
+    },
+    {
+      "id": "openai-gpt-6-2-astra",
+      "name": "GPT-6.2 Astra",
+      "provider": "OpenAI",
+      "tier": "Frontier Pro",
+      "inputPer1M": 8.0,
+      "outputPer1M": 40.0,
+      "cachedInputPer1M": 0.4,
+      "supportsBatch": true,
+      "batchDiscount": 0.5,
+      "contextWindow": "400K",
+      "bestFor": "Deep research synthesis, formal verification, and hard reasoning"
+    },
+    {
+      "id": "anthropic-claude-haiku-5-5",
+      "name": "Claude Haiku 5.5",
+      "provider": "Anthropic",
+      "tier": "Economy",
+      "inputPer1M": 0.1,
+      "outputPer1M": 0.5,
+      "cachedInputPer1M": 0.01,
+      "supportsBatch": true,
+      "batchDiscount": 0.5,
+      "contextWindow": "200K",
+      "bestFor": "Real-time customer support, extraction, and sub-agent workers"
+    },
+    {
+      "id": "anthropic-claude-sonnet-5-5",
+      "name": "Claude Sonnet 5.5",
+      "provider": "Anthropic",
+      "tier": "Flagship",
+      "inputPer1M": 2.0,
+      "outputPer1M": 10.0,
+      "cachedInputPer1M": 0.1,
+      "supportsBatch": true,
+      "batchDiscount": 0.5,
+      "contextWindow": "1M",
+      "bestFor": "Software engineering, structured analysis, and tool-use agents"
+    },
+    {
+      "id": "anthropic-claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "tier": "Frontier",
+      "inputPer1M": 4.0,
+      "outputPer1M": 20.0,
+      "cachedInputPer1M": 0.2,
+      "supportsBatch": true,
+      "batchDiscount": 0.5,
+      "contextWindow": "1M",
+      "bestFor": "Complex architecture design, auditing, and autonomous coding"
+    },
+    {
+      "id": "google-gemini-2-5-flash-lite",
+      "name": "Gemini 2.5 Flash-Lite",
+      "provider": "Google",
+      "tier": "Economy",
+      "inputPer1M": 0.1,
+      "outputPer1M": 0.4,
+      "cachedInputPer1M": 0.01,
+      "supportsBatch": true,
+      "batchDiscount": 0.5,
+      "contextWindow": "1M",
+      "bestFor": "Lowest-cost bulk extraction, tagging, and high-throughput ETL"
+    },
+    {
+      "id": "google-gemini-3-8-flash",
+      "name": "Gemini 3.8 Flash",
+      "provider": "Google",
+      "tier": "Mid-Tier",
+      "inputPer1M": 0.75,
+      "outputPer1M": 3.75,
+      "cachedInputPer1M": 0.075,
+      "supportsBatch": true,
+      "batchDiscount": 0.5,
+      "contextWindow": "1M",
+      "bestFor": "Cost-efficient multimodal RAG and high-speed agent loops"
+    },
+    {
+      "id": "google-gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "provider": "Google",
+      "tier": "Flagship",
+      "inputPer1M": 3.0,
+      "outputPer1M": 15.0,
+      "cachedInputPer1M": 0.15,
+      "supportsBatch": true,
+      "batchDiscount": 0.5,
+      "contextWindow": "2M",
+      "bestFor": "Long-context reasoning, repository analysis, and multimodal workflows"
+    },
+    {
+      "id": "google-gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "provider": "Google",
+      "tier": "Frontier",
+      "inputPer1M": 4.0,
+      "outputPer1M": 20.0,
+      "cachedInputPer1M": 0.2,
+      "supportsBatch": true,
+      "batchDiscount": 0.5,
+      "contextWindow": "2M",
+      "bestFor": "Frontier scientific, mathematical, and high-stakes enterprise tasks"
+    }
+  ]
+}

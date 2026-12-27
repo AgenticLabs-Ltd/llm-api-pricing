@@ -1,0 +1,29 @@
+{
+  "name": "apiburnrate-cli",
+  "version": "1.0.0",
+  "description": "Open late-2026 LLM API pricing ledger (OpenAI GPT-6, Anthropic Claude 5.5, Google Gemini 4) & zero-dependency CLI burn-rate estimator by ApiBurnRate.com.",
+  "type": "module",
+  "bin": {
+    "apiburnrate": "./bin/apiburnrate.mjs"
+  },
+  "scripts": {
+    "demo": "node ./bin/apiburnrate.mjs --requests 100000 --in 1500 --out 400 --cache 50"
+  },
+  "homepage": "https://apiburnrate.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AgenticLabs-Ltd/llm-api-pricing.git"
+  },
+  "keywords": [
+    "llm-pricing",
+    "ai-cost-calculator",
+    "openai-pricing",
+    "anthropic-pricing",
+    "gemini-pricing",
+    "prompt-caching",
+    "batch-api",
+    "finops",
+    "token-calculator"
+  ],
+  "license": "MIT"
+}
